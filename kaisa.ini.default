@@ -1,0 +1,37 @@
+[server]
+cross=*
+listen=:9999
+salt=iojp9y)(T(FG9B)(Pg09TR98G(ob90)-_))
+adminID=1
+# 代理的域名
+domain=https://eeu97.com
+ftp=vsftp
+
+[log]
+path=log/hugo.log
+day=true
+size=0
+
+[mysql]
+host =127.0.0.1
+port=3306
+username=root
+password=&@1rEtglnId0i5w1
+db=shop
+
+
+[redis]
+addr=23.225.165.34:6379
+pass=hugonodahaiten
+
+[store]
+# 存放图片的目录
+image=rule/image
+# 存放视频的目录
+video=rule/video
+
+[key]
+# 存放key文件目录
+dir=/home/app/hugo_backend/public/json/key
+# 解析到key文件目录的域名
+domain=http://23.225.165.42:9999/

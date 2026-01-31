@@ -1,0 +1,12 @@
+POST http://23.225.165.42:9999/get/user/by/ftpuser HTTP/2.0
+content-type: application/json
+
+{
+    "ftp_user": "shenhe"
+}
+
+###
+
+POST http://192.168.50.226:9999/test/rule
+
+ {"identifier": "dm_613005_2", "ftpuser": "", "project": "test", "user": "test", "comefrom": 0, "rule": "test", "filename": "dm_613005_2.mp4", "video": {"title": "\u5927\u5976\u7f51\u5c31\u51fa\u6c34", "cat": "mm_\u624b\u673a\u4e0b\u8f7d", "subcat": "\u56fd\u4ea7\u81ea\u62cd", "uploader": "", "actor": ""}, "postparam": {"duration": 1469, "play_url": "", "download_url": "/test/test/dm_613005_2/dm_613005_2.mp4", "thumb_longview": "/test/test/dm_613005_2/dm_613005_2_longPreview.jpg", "thumbnail": "/test/test/dm_613005_2/dm_613005_2_thumb_3.jpg", "thumb_ver": "/test/test/dm_613005_2/dm_613005_2_hor.jpg", "thumb_hor": "/test/test/dm_613005_2/dm_613005_2_ver.jpg", "thumb_series": [3, 61, 119, 177, 235, 293, 351, 409, 467, 525, 583, 641, 699, 757, 815, 873, 931, 989, 1047, 1105, 1163, 1221, 1279, 1337, 1395], "cover": "/test/test/dm_613005_2/dm_613005_2.jpg", "webp_count": 0, "webp": "", "preview": "", "part_video": ""}, "overwrite": true, "pool": false, "dryrun": false, "status": 0, "owner": "test", "image": {"title": null, "cat": null, "subcat": null, "actor": null}, "isspider": false}
